@@ -1,5 +1,7 @@
 ### Windows
 
+# It's 32-bit only. Now fuck off Louka
+
 First things first, let's get down with our requirements. discord.lua is based off of Luajit, and in this case it uses luapower. Google luapower and download the latest version. Don't do it through luarocks. I will hate you if you do.
 
 Once you've got that downloaded, extract it somewhere handy-- like your `Documents\luapower`. Now you're going to want to create two new directories, one for `%LUA_PATH%` and one for `%LUA_CPATH%`. I personally created them at C:\LUA_PATH and C:\LUA_CPATH. You can put them wherever but I will refer to them in that location in this tutorial.
